@@ -1,0 +1,6 @@
+# This lab:
+/lab-01_makefile
+/lab-01_makefile.exe
+# General build directories:
+# - for Makefile:
+/obj/

@@ -4,4 +4,4 @@
 # General build directories:
 # - for Makefile:
 /obj/
-/src/.vscode
+.vscode/

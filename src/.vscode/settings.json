@@ -1,9 +1,0 @@
-{
-    "files.associations": {
-        "*.embeddedhtml": "html",
-        "stdio.h": "c",
-        "time.h": "c",
-        "algorithm.h": "c",
-        "io.h": "c"
-    }
-}

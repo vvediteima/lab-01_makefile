@@ -1,7 +1,7 @@
 .PHONY: all clean
 
 CC=gcc
-CFLAGS=-std=c17 -Wall -Werror -Wextra -DDEBUG
+CFLAGS=-std=c17 -Wall -Werror -Wextra # -DMULTIDEF -DDEBUG -DUNDEFREF
 INCDIRS=-Iinclude -Iinclude/libs
 EXECUTABLE=lab-01_makefile
 

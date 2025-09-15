@@ -1,5 +1,8 @@
 #include <stdio.h>
 #include <time.h>
+
+#ifndef UNDEFREF
+
 void logDebug(char* msg) {
     #ifndef DEBUG
         (void)msg;
@@ -12,3 +15,11 @@ void logDebug(char* msg) {
     printf("[%s] %s\n", buf, msg);
     #endif
 }
+
+#endif
+
+#ifdef MULTIDEF
+    int max(int a, int b) {
+        return (a+b);
+    }
+#endif
